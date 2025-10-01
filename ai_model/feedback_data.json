@@ -1,0 +1,98 @@
+[
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\Working Projects\\Working Projects\\Project Tracker\\project_tracker_django\\venv\\Lib\\site-packages\\tzdata-2025.1.dist-info\\REQUESTED",
+        "manual_category": "environment",
+        "manual_purpose": "Virtual Environment Component",
+        "timestamp": 1747752567.2356107
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\Working Projects\\Working Projects\\my_capstone_project\\venv\\Lib\\site-packages\\asgiref\\py.typed",
+        "manual_category": "environment",
+        "manual_purpose": "Virtual Environment Component",
+        "timestamp": 1747754559.3186724
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\Working Projects\\Working Projects\\PricePilot\\pricepilot_project\\manage.py",
+        "manual_category": "python_code",
+        "manual_purpose": "Code File",
+        "timestamp": 1747755201.4932513
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\Working Projects\\Working Projects\\PricePilot\\pricepilot_project\\settings.py",
+        "manual_category": "python_code",
+        "manual_purpose": "Code File",
+        "timestamp": 1747755210.5856776
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\Working Projects\\Working Projects\\PricePilot\\pricepilot_project\\urls.py",
+        "manual_category": "python_code",
+        "manual_purpose": "Code File",
+        "timestamp": 1747755222.890655
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\hole.io.py",
+        "manual_category": "python_code",
+        "manual_purpose": "Code File",
+        "timestamp": 1747755265.095019
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\recursive.js",
+        "manual_category": "javascript_code",
+        "manual_purpose": "Unknown",
+        "timestamp": 1747769679.0898988
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\xml parser.py",
+        "manual_category": "python_code",
+        "manual_purpose": "xml parser",
+        "timestamp": 1747769704.9527462
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\Working Projects\\Working Projects\\example xml files\\basic-structure.xml",
+        "manual_category": "other",
+        "manual_purpose": "xml",
+        "timestamp": 1747769782.1306522
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\Working Projects\\Working Projects\\example xml files\\complex-nested.xml",
+        "manual_category": "other",
+        "manual_purpose": "xml",
+        "timestamp": 1747769802.2340004
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\Working Projects\\Working Projects\\example xml files\\large-dataset.xml",
+        "manual_category": "other",
+        "manual_purpose": "xml",
+        "timestamp": 1747769820.48697
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\Working Projects\\Working Projects\\example xml files\\mixed-content.xml",
+        "manual_category": "other",
+        "manual_purpose": "xml",
+        "timestamp": 1747769837.5919292
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\Working Projects\\Working Projects\\example xml files\\namespaces.xml",
+        "manual_category": "other",
+        "manual_purpose": "xml",
+        "timestamp": 1747769857.3401694
+    },
+    {
+        "file_path": "C:/Users/Jason/OneDrive/Desktop/AI training tests\\Working Projects\\Working Projects\\my_capstone_project\\learning_tool\\templates\\learning_tool\\resource\\search_results.html",
+        "manual_category": "other",
+        "manual_purpose": "html",
+        "timestamp": 1747770004.6833897
+    },
+    {
+        "file_path": "C:/",
+        "manual_category": "directory",
+        "manual_purpose": "Analysis Root",
+        "timestamp": 1747924259.7885425
+    },
+    {
+        "file_path": "C:/$WINRE_BACKUP_PARTITION.MARKER",
+        "manual_category": "directory",
+        "manual_purpose": "system backup",
+        "timestamp": 1747924318.293345
+    }
+]

@@ -1,0 +1,18 @@
+# Libraries for file analysis and parsing
+chardet>=5.1.0
+beautifulsoup4>=4.12.3
+lxml>=4.9.3  # lxml is often used by BeautifulSoup for better performance/parsing
+PyYAML>=6.0.1
+
+# Library for potential advanced analysis (already included by user)
+nltk>=3.8.1
+scikit-learn>=1.3.2
+
+# Library for PDF generation
+reportlab>=4.0.0
+
+# Library for potential web app later (already included by user)
+Flask>=3.0.0
+
+# Note: Built-in Python modules like os, shutil, re, and tkinter
+# do not need to be listed here as they are part of the standard library.
